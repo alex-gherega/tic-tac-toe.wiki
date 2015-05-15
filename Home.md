@@ -7,6 +7,7 @@ Week 2 training assignament:
     2. this looks like [ [nil nil nil] [nil nil nil] [nil nil nil] ]
     3. abstract away as much as possible (NOTE: use this everywhere)
 * 2 players
+* we trust each-other: **we solemnly swear to only place markers where cells on board are empty**
 * players as functions
 * you need a function to check if we have a winner after each move
 * place you code into namespaces (e.g. one for environment, one for ttt-model containing the checkers, one for player - updating the board functions)
