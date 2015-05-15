@@ -3,9 +3,9 @@ Welcome to the tic-tac-toe wiki!
 Week 2 training assignament:
 
 * 3x3 matrix board
-1. have a function creating an empty board
-2. this looks like [ [nil nil nil] [nil nil nil] [nil nil nil] ]
-3. abstract away as much as possible (NOTE: use this everywhere)
+    1. have a function creating an empty board
+    2. this looks like [ [nil nil nil] [nil nil nil] [nil nil nil] ]
+    3. abstract away as much as possible (NOTE: use this everywhere)
 * 2 players
 * players as functions
 * you need a function to check if we have a winner after each move
